@@ -14,6 +14,7 @@
         else
             return RecuSearch(arr, from+1, value);
     }
+    //Bài 1. Cài RecuSearch2(Array arr, int value)
     static int SentSearch(int[] arr, int value)
     {
         int temp = arr[arr.Length-1];
@@ -48,6 +49,8 @@
         }
         return -1;
     }
+    //Bài 2. Cài đặt BinSearchRecu(int[] arr, int from, int value)
+    //Bài 3. Cài đặt BinSearchRecu2(Array arr, int value)
     static void Main(string[] args)
     {
         int[] arr = new int[5]{2, 4, 3, 7, 9};
